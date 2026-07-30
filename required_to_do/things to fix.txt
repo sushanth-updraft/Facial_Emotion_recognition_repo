@@ -1,0 +1,8 @@
+things to fix -
+chat bot
+song
+text box
+
+here groq key is responsible for the fetching of the information from the user to the llama 3.1b 
+*groq is the api responsible for the user and the models interaction
+*everything works in the groq cloud server

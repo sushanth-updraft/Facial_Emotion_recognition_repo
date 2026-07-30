@@ -1,0 +1,2 @@
+C:\Users\sushanth\AppData\Local\Programs\Python\Python313\python.exe realtime.py
+run this line in terminal to open the web cam

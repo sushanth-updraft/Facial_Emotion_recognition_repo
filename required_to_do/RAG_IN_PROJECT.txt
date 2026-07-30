@@ -1,0 +1,12 @@
+User
+   ↓
+Embedding Model
+   ↓
+Vector Database
+   ↓
+Retrieve Relevant Documents
+   ↓
+Llama 3.2
+   ↓
+Grounded Answer
+"I implemented a Retrieval-Augmented Generation (RAG) pipeline using ChromaDB, BGE embeddings, and Llama 3.2 to ground responses in our custom music recommendation knowledge base. The chatbot explains recommendations, answers questions about emotions and music, and avoids hallucinations by retrieving relevant documents before generation.
